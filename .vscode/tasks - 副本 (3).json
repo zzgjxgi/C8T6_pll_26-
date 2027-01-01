@@ -1,1 +1,16 @@
-
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Keil Build & Flash",
+            "type": "process",
+            "command": "cmd.exe",
+            "args": [
+                "/c",
+                "\"D:\\Program Files\\MDK543KEIL\\UV4\\UV4.exe\" -b \"D:\\STM32\\C8T6_pll_26\\C8T6_pll_26.uvprojx\" -o \"D:\\STM32\\C8T6_pll_26\\build_log.txt\" && \"D:\\Program Files\\STMicroelectronics\\STM32Cube\\STM32CubeProgrammer\\bin\\STM32_Programmer_CLI.exe\" -c port=SWD -w \"D:\\STM32\\C8T6_pll_26\\Objects\\C8T6_pll_26.hex\" -v -rst"
+            ],
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": []
+        }
+    ]
+}

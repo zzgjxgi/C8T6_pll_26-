@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Keil Build",
+            "type": "shell",
+            "command": "D:\\Program Files\\MDK543KEIL\\UV4\\UV4.exe",
+            "args": [
+                "-b",
+                "D:\\STM32\\C8T6_pll_26\\test.uvprojx",
+                "-o",
+                "D:\\STM32\\C8T6_pll_26\\build_log.txt"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}

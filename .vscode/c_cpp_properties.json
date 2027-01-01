@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "name": "STM32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "D:/Program Files/MDK543KEIL/ARM/ARMCLANG/include",
+                "D:/Program Files/MDK543KEIL/ARM/ARMCLANG/include/libcxx",
+                "D:/Program Files/MDK543KEIL/ARM/ARMCLANG/lib/clang/20/include"
+            ],
+            "defines": [
+                "USE_STDPERIPH_DRIVER",
+                "STM32F10X_MD"
+            ],
+            "cStandard": "c99",
+            "intelliSenseMode": "gcc-arm",
+            "compilerPath": "D:/Program Files/MDK543KEIL/ARM/ARMCLANG/bin/armclang.exe"
+        }
+    ],
+    "version": 4
+}
