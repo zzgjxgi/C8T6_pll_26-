@@ -1,0 +1,155 @@
+
+一，参数帧协议
+
+偏移    字节    内容
+ 0      1B     CC
+ 1      1B     DD
+ 2      1B     LEN         ← 数据区字节数（固定 80）
+ 3     80B     参数区（20 × 4 字节，小端）
+ 83     2B     CRC16（低位在前）
+ 
+ 二，// 参数结构体（对应 20 个参数）
+typedef struct {
+    uint32_t scan_start_val;    // 0
+    uint32_t scan_end_val;      // 1
+    uint32_t scan_step_khz;     // 2
+    uint32_t param_04;          // 3
+    uint32_t param_05;          // 4
+    // ... 到 param_19
+    uint32_t param_19;          // 19
+} param_t;
+
+extern param_t g_params;
+
+// 心跳 / 参数变化时调用
+void send_param_frame(void)
+{
+    uint8_t buf[90];
+    int idx = 0;
+    
+    buf[idx++] = 0xCC;
+    buf[idx++] = 0xDD;
+    buf[idx++] = sizeof(param_t);   // LEN = 80
+    
+    // 按内存顺序拷贝（小端 MCU 直接 memcpy 即可）
+    memcpy(&buf[idx], &g_params, sizeof(param_t));
+    idx += sizeof(param_t);
+    
+    // CRC16-Modbus
+    uint16_t crc = crc16(buf, idx);
+    buf[idx++] = crc & 0xFF;
+    buf[idx++] = (crc >> 8) & 0xFF;
+    
+    uart_send(buf, idx);    // 共 85 字节
+}
+
+三，参数帧变量列表20个
+// ==================== 全局变量定义 ====================
+uint32_t scan_start_val = 35000;//扫描起始频率(kc)，min
+uint32_t scan_end_val   = 4400000;//扫描起始频率(kc)，max
+uint16_t scan_step_khz  = 25;//扫描步长（kc）
+uint16_t user_scan_step_khz = 25;//当前扫描步长（kc）
+
+uint32_t current_freq = 145000;//上电默认频率（kc）
+uint32_t tx_freq_khz  = 145000;//上电默认发射频率（kc）
+int16_t  tx_offset_khz = 0;//发射频率偏移量（kc）
+
+uint32_t tx_lock_delay_us = 0;//发射延时
+uint32_t rx_lock_delay_us = 0;//发射延时
+
+uint16_t PRESCALER_P = 64;//预分频模数
+uint32_t IF1  = 45100000UL;//接收中频（Hz）
+uint16_t R_VAL = 2880;//R分频系数
+uint32_t F_REF = 14400000UL;//PLL参考时钟频率（Hz）
+uint8_t  current_band_index = 1;//
+
+volatile uint8_t  freq_ready  = 0;//
+volatile uint8_t  volt_ready  = 0;//
+volatile uint32_t output_freq = 0;//串口上传数据帧中的频率数据（形参）
+volatile uint32_t output_volt = 0;//串口上传数据帧中的电压数据（形参）
+
+/////////
+//芯片连续调试调度函数的变量	
+// 定义全局变量（实际分配内存）
+
+volatile uint8_t chip_debug_type = 0;        // 调试的芯片型号
+volatile uint32_t chip_debug_freq_khz = 0;   // 芯片调试的频率（形参，单位：kHz）
+
+四，原代码组装发送数据帧（供参考或改进）
+/******************************************************
+	*
+	* 自定义帧组装函数
+	* 串口带帧头组装输出
+	* 十字节完整帧格式：AA BB 频率4字节 电压4字节
+	* 对应代码中的输出格式：模式三：scan_output_mode == 3
+	*
+*/
+void Serial_Output(uint32_t freq, uint32_t volt) {
+    if (scan_output_mode == 0) {
+        USART1_SendNum(freq, NULL, ",");
+        USART1_SendNum(volt, NULL, "\r\n");
+    } else if (scan_output_mode == 3) {
+        struct __attribute__((packed)) {
+            uint8_t  head[2];
+            int32_t  freq_khz;
+            int32_t  volt_mv;
+        } frame = {{0xAA, 0xBB}, (int32_t)freq, (int32_t)volt};
+        UART1_SendBuffer((uint8_t*)&frame, sizeof(frame));
+    }
+    // 其他模式可按需扩展
+}
+
+
+
+五，需要新增：组装发送函数，快照函数。
+
+
+六，思考，先计划个实现步骤
+
+
+
+
+七，
+CRC16-Modbus（跟状态帧、参数帧统一）：
+
+项	值
+算法	CRC16-Modbus
+初值	0xFFFF
+多项式	0xA001（反射）
+输入反射	是
+输出反射	是
+输出异或	0x0000
+字节序	低字节在前（跟 Modbus RTU 一致）
+覆盖范围	从帧头到数据尾，不含 CRC 自身
+
+参考：下位机
+// CRC16-Modbus，初值 0xFFFF，多项式 0xA001（反射）
+uint16_t crc16(const uint8_t *data, uint16_t len)
+{
+    uint16_t crc = 0xFFFF;
+    for (uint16_t i = 0; i < len; i++) {
+        crc ^= data[i];
+        for (uint8_t j = 0; j < 8; j++) {
+            if (crc & 1) {
+                crc = (crc >> 1) ^ 0xA001;
+            } else {
+                crc >>= 1;
+            }
+        }
+    }
+    return crc;
+}
+上位机
+@staticmethod
+def _crc16(data: bytes) -> int:
+    crc = 0xFFFF
+    for b in data:
+        crc ^= b
+        for _ in range(8):
+            if crc & 1:
+                crc = (crc >> 1) ^ 0xA001
+            else:
+                crc >>= 1
+    return crc
+
+八，
