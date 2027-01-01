@@ -1,0 +1,428 @@
+Dependencies for Project 'C8T6_pll_26', Target 'Target_1': (DO NOT MODIFY !)
+CompilerVersion: 6240000::V6.24::ARMCLANG
+F (.\adf4351.c)(0x6AF2901B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/adf4351.o -MMD)
+I (adf4351.h)(0x6AE1C680)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+I (pll_driver.h)(0x6AFAB97B)
+I (usart1_adc.h)(0x6AE1E738)
+I (chip_test.h)(0x6AF58DE4)
+I (help_text.h)(0x6AE1E068)
+I (params.h)(0x6AFA75DC)
+I (pc_cmd.h)(0x6AEFD9B1)
+I (pin_config.h)(0x6AE1E0A5)
+I (flags_manager.h)(0x6AFAB86A)
+F (.\cal_flash.c)(0x6AE1C68C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/cal_flash.o -MMD)
+I (cal_flash.h)(0x6AE1C694)
+I (params.h)(0x6AFA75DC)
+I (usart1_adc.h)(0x6AE1E738)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+I (flags_manager.h)(0x6AFAB86A)
+F (.\chip_test.c)(0x6AF58DE4)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/chip_test.o -MMD)
+I (chip_test.h)(0x6AF58DE4)
+I (adf4351.h)(0x6AE1C680)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+I (pin_config.h)(0x6AE1E0A5)
+I (pll_driver.h)(0x6AFAB97B)
+I (usart1_adc.h)(0x6AE1E738)
+I (params.h)(0x6AFA75DC)
+I (flags_manager.h)(0x6AFAB86A)
+I (pc_cmd.h)(0x6AEFD9B1)
+I (help_text.h)(0x6AE1E068)
+F (.\dac_mc144110.c)(0x6AE1E013)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/dac_mc144110.o -MMD)
+I (dac_mc144110.h)(0x6AE1E024)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+I (pin_config.h)(0x6AE1E0A5)
+I (flags_manager.h)(0x6AFAB86A)
+I (usart1_adc.h)(0x6AE1E738)
+I (params.h)(0x6AFA75DC)
+F (.\events.c)(0x6AF5163B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/events.o -MMD)
+I (events.h)(0x6AEFCD3C)
+I (params.h)(0x6AFA75DC)
+I (usart1_adc.h)(0x6AE1E738)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+F (.\flags_manager.c)(0x6AFAB86A)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/flags_manager.o -MMD)
+I (flags_manager.h)(0x6AFAB86A)
+I (usart1_adc.h)(0x6AE1E738)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+I (scan.h)(0x6AF82424)
+I (params.h)(0x6AFA75DC)
+I (events.h)(0x6AEFCD3C)
+I (chip_test.h)(0x6AF58DE4)
+I (adf4351.h)(0x6AE1C680)
+I (pll_driver.h)(0x6AFAB97B)
+F (.\help_text.c)(0x6AF965E3)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/help_text.o -MMD)
+I (help_text.h)(0x6AE1E068)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+I (usart1_adc.h)(0x6AE1E738)
+I (params.h)(0x6AFA75DC)
+I (flags_manager.h)(0x6AFAB86A)
+F (.\main.c)(0x6AEE7986)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/main.o -MMD)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+I (pll_driver.h)(0x6AFAB97B)
+I (usart1_adc.h)(0x6AE1E738)
+I (chip_test.h)(0x6AF58DE4)
+I (adf4351.h)(0x6AE1C680)
+I (pc_cmd.h)(0x6AEFD9B1)
+I (dac_mc144110.h)(0x6AE1E024)
+I (help_text.h)(0x6AE1E068)
+I (params.h)(0x6AFA75DC)
+I (scan.h)(0x6AF82424)
+I (pin_config.h)(0x6AE1E0A5)
+I (cal_flash.h)(0x6AE1C694)
+I (flags_manager.h)(0x6AFAB86A)
+I (events.h)(0x6AEFCD3C)
+F (.\params.c)(0x6AFA75DC)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/params.o -MMD)
+I (params.h)(0x6AFA75DC)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+I (usart1_adc.h)(0x6AE1E738)
+I (pll_driver.h)(0x6AFAB97B)
+I (dac_mc144110.h)(0x6AE1E024)
+I (help_text.h)(0x6AE1E068)
+I (adf4351.h)(0x6AE1C680)
+I (pin_config.h)(0x6AE1E0A5)
+I (cal_flash.h)(0x6AE1C694)
+I (flags_manager.h)(0x6AFAB86A)
+I (events.h)(0x6AEFCD3C)
+F (.\pc_cmd.c)(0x6AFAB86A)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/pc_cmd.o -MMD)
+I (pc_cmd.h)(0x6AEFD9B1)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+I (pll_driver.h)(0x6AFAB97B)
+I (usart1_adc.h)(0x6AE1E738)
+I (params.h)(0x6AFA75DC)
+I (adf4351.h)(0x6AE1C680)
+I (dac_mc144110.h)(0x6AE1E024)
+I (help_text.h)(0x6AE1E068)
+I (chip_test.h)(0x6AF58DE4)
+I (scan.h)(0x6AF82424)
+I (pin_config.h)(0x6AE1E0A5)
+I (cal_flash.h)(0x6AE1C694)
+I (flags_manager.h)(0x6AFAB86A)
+I (events.h)(0x6AEFCD3C)
+F (.\pin_config.c)(0x6AE1E099)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/pin_config.o -MMD)
+I (pin_config.h)(0x6AE1E0A5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+I (flags_manager.h)(0x6AFAB86A)
+F (.\pll_driver.c)(0x6AFABEE9)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/pll_driver.o -MMD)
+I (pll_driver.h)(0x6AFAB97B)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+I (pc_cmd.h)(0x6AEFD9B1)
+I (usart1_adc.h)(0x6AE1E738)
+I (chip_test.h)(0x6AF58DE4)
+I (adf4351.h)(0x6AE1C680)
+I (params.h)(0x6AFA75DC)
+I (pin_config.h)(0x6AE1E0A5)
+I (flags_manager.h)(0x6AFAB86A)
+F (.\scan.c)(0x6AFAAB66)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/scan.o -MMD)
+I (scan.h)(0x6AF82424)
+I (pll_driver.h)(0x6AFAB97B)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+I (adf4351.h)(0x6AE1C680)
+I (params.h)(0x6AFA75DC)
+I (usart1_adc.h)(0x6AE1E738)
+I (pin_config.h)(0x6AE1E0A5)
+I (cal_flash.h)(0x6AE1C694)
+I (flags_manager.h)(0x6AFAB86A)
+F (.\usart1_adc.c)(0x6AE1E72D)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/usart1_adc.o -MMD)
+I (usart1_adc.h)(0x6AE1E738)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+I (params.h)(0x6AFA75DC)
+I (pll_driver.h)(0x6AFAB97B)
+I (pin_config.h)(0x6AE1E0A5)
+I (flags_manager.h)(0x6AFAB86A)
+F (D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/src/misc.c)(0x69D620E5)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/misc.o -MMD)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+F (D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/src/stm32f10x_adc.c)(0x69D620E5)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/stm32f10x_adc.o -MMD)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+F (D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/src/stm32f10x_flash.c)(0x69D620E5)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/stm32f10x_flash.o -MMD)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+F (D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/src/stm32f10x_gpio.c)(0x69D620E5)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/stm32f10x_gpio.o -MMD)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+F (D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/src/stm32f10x_iwdg.c)(0x69D620E5)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/stm32f10x_iwdg.o -MMD)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+F (D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/src/stm32f10x_rcc.c)(0x69D620E5)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/stm32f10x_rcc.o -MMD)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+F (D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/src/stm32f10x_usart.c)(0x69D620E5)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/stm32f10x_usart.o -MMD)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+F (D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/src/stm32f10x_wwdg.c)(0x69D620E5)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/stm32f10x_wwdg.o -MMD)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
+F (RTE/Device/STM32F103C8/RTE_Device.h)(0x69D620E7)()
+F (RTE/Device/STM32F103C8/startup_stm32f10x_md.s)(0x69D620E5)(--target=arm-arm-none-eabi -mcpu=cortex-m3 -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4 -Wa,armasm,--pd,"__MICROLIB SETA 1" -Wa,armasm,--pd,"__EVAL SETA 1"-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-Wa,armasm,--pd,"__UVISION_VERSION SETA 543" -Wa,armasm,--pd,"STM32F10X_MD SETA 1" -Wa,armasm,--pd,"_RTE_ SETA 1"-o ./objects/startup_stm32f10x_md.o)
+F (RTE/Device/STM32F103C8/stm32f10x_conf.h)(0x69D620E6)()
+F (RTE/Device/STM32F103C8/system_stm32f10x.c)(0x69D620E5)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I D:/Keil_v5/Keil/STM32F1xx_DFP/2.4.0/Device/Include -D__STM32F10X_HD__ -D__CLANG_COMPILER__ -Wno-strict-aliasing -Wno-missing-prototypes-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-I"D:/Program Files/MDK543KEIL/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/Include"-I"D:/Program Files/MDK543KEIL/ARM/Packs/Keil/STM32F1xx_DFP/2.4.0/Device/StdPeriph_Driver/inc"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DIP="IPR" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o ./objects/system_stm32f10x.o -MMD)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm3.h)(0x69D5BB40)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h)(0x69D620E5)
+I (RTE\Device\STM32F103C8\stm32f10x_conf.h)(0x69D620E6)
+I (RTE\_Target_1\RTE_Components.h)(0x6AF5282C)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_adc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_flash.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_iwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_usart.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\stm32f10x_wwdg.h)(0x69D620E5)
+I (D:\Program Files\MDK543KEIL\ARM\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\StdPeriph_Driver\inc\misc.h)(0x69D620E5)
